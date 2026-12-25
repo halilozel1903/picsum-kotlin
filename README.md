@@ -5,10 +5,10 @@
 <p align="center">
   <a href="https://github.com/halilozel1903/picsum-kotlin/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/picsum-kotlin/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/picsum-kotlin"><img src="https://jitpack.io/v/halilozel1903/picsum-kotlin.svg" alt="JitPack"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
+  <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
   <img src="https://img.shields.io/badge/Lorem%20Picsum-v2-2E5AAC" alt="Lorem Picsum v2">
   <img src="https://img.shields.io/badge/Ktor-3.6-087CFA?logo=ktor&logoColor=white" alt="Ktor 3.6">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.09-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.12-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
   <img src="https://img.shields.io/badge/sample-Android%20tablet-3DDC84?logo=android&logoColor=white" alt="Android tablet sample">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
 </p>
@@ -88,10 +88,10 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.picsum-kotlin:picsum:1.0.0")
+    implementation("com.github.halilozel1903.picsum-kotlin:picsum:1.1.0")
 
     // Optional: use OkHttp instead of Ktor's CIO engine.
-    implementation("io.ktor:ktor-client-okhttp:3.6.0")
+    implementation("io.ktor:ktor-client-okhttp:3.6.3")
 }
 ```
 
@@ -236,9 +236,14 @@ adb shell am start -n io.github.halilozel1903.picsum.sample/.MainActivity --es s
 | `picsum` | Pure Kotlin/JVM: `PicsumClient`, `Picsum` / `PicsumImage` url builder, `PhotoSize`, `WallpaperSize`, models. Published as `picsum` |
 | `sample` | The Compose tablet gallery, with screenshot scenes |
 
+## Requirements
+
+- Any JVM or Android project on Java 17
+- To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
+
 ## Tech stack
 
-Kotlin 2.4 · Ktor 3.6 (CIO, OkHttp) · kotlinx.serialization · kotlinx.coroutines · AGP 9.4 with built-in Kotlin · Gradle 9.6 · Jetpack Compose (BOM 2026.09) · Material 3 · Coil 3 (sample) · GitHub Actions with Android emulators
+Kotlin 2.5 · Ktor 3.6 (CIO, OkHttp) · kotlinx.serialization · kotlinx.coroutines · AGP 9.5 with built-in Kotlin · Gradle 9.9 · Jetpack Compose (BOM 2026.12) · Material 3 · Coil 3 (sample) · GitHub Actions with Android emulators
 
 ## Credits
 
@@ -246,6 +251,10 @@ Kotlin 2.4 · Ktor 3.6 (CIO, OkHttp) · kotlinx.serialization · kotlinx.corouti
 - **The photos come from [Unsplash](https://unsplash.com)** and belong to their photographers. Each photo's `author` is its photographer and `url` its Unsplash page; the sample shows the author with every photo and links to the Unsplash page from the detail screen. Please credit photographers the same way in your app, and check the [Unsplash license](https://unsplash.com/license) before using a photo beyond placeholders.
 
 This project is not affiliated with Lorem Picsum or Unsplash.
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `./gradlew test` before opening a PR.
 
 ## License
 
