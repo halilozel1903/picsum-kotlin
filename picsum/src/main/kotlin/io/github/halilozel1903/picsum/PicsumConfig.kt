@@ -22,7 +22,7 @@ public class PicsumConfig internal constructor() {
     public var transport: PicsumTransport? = null
 
     /** Sent with every request. */
-    public var userAgent: String = "picsum-kotlin/1.0.0 (+https://github.com/halilozel1903/picsum-kotlin)"
+    public var userAgent: String = "picsum-kotlin/1.1.0 (+https://github.com/halilozel1903/picsum-kotlin)"
 
     /** Timeout of one request, in milliseconds. */
     public var requestTimeoutMillis: Long = 30_000

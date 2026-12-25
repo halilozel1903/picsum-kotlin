@@ -40,7 +40,7 @@ class GalleryRepository(private val client: PicsumClient) {
                 PicsumClient {
                     // Shares OkHttp with Coil.
                     engine = OkHttp.create()
-                    userAgent = "picsum-kotlin-sample/1.0.0 (+https://github.com/halilozel1903/picsum-kotlin)"
+                    userAgent = "picsum-kotlin-sample/1.1.0 (+https://github.com/halilozel1903/picsum-kotlin)"
                     maxRetries = 3
                     retryDelayMillis = 1_000
                 },

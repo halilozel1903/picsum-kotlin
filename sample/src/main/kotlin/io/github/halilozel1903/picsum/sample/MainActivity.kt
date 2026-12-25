@@ -56,7 +56,7 @@ class MainActivity : ComponentActivity() {
                 .addInterceptor { chain ->
                     chain.proceed(
                         chain.request().newBuilder()
-                            .header("User-Agent", "picsum-kotlin-sample/1.0.0 (+https://github.com/halilozel1903/picsum-kotlin)")
+                            .header("User-Agent", "picsum-kotlin-sample/1.1.0 (+https://github.com/halilozel1903/picsum-kotlin)")
                             .build(),
                     )
                 }
